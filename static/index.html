@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container flex row border montserrat-400">
+      <aside class="sidebar border">
+        <div class="logo">
+            <img src="img/logo.png" alt="logo">
+            <h2>Dashboard</h2>
+        </div>
+        <nav class="main-menu flex center ">
+            <ul class="main-menu-inner flex column">
+                <li class="main-menu-item flex row"><i class="fa-regular fa-house"></i><a href="">Główna</a></li>
+                <li class="main-menu-item flex row"><i class="fa-solid fa-chart-area"></i><a href="">Statystyki</a></li>
+                <li class="main-menu-item flex row"><i class="fa-regular fa-calendar"></i><a href="">Kalendarz</a></li>
+                <li class="main-menu-item flex row"><i class="fa-solid fa-gear"></i><a href="">Ustawienia</a></li>
+            </ul>
+        </nav>
+      </aside>
+      <main class="content border">
+        <div class="title"><h1>Witaj ponownie</h1>
+        <button><i>X</i></button></div>
+        <div class="stats">
+
+        </div>
+        <div class="stats-item flex row">
+            <h2>Sprzedaż</h2>
+            <p>1.287</p>
+        </div>
+          <div class="stats-item flex row">
+            <h2>Użytkownicy</h2>
+            <p>987</p>
+        </div>
+          <div class="stats-item flex row">
+            <h2>Powiadomienia</h2>
+            <p>5</p>
+        </div>
+        <div class="notes">
+            <h2>Dodaj notatkę</h2>
+            <input type="text" placeholder="Wpisz treść...">
+            <button><i>Dodaj</i></button>
+        </div>
+      </main>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
+
